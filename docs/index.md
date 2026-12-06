@@ -22,7 +22,7 @@ Each widget has its own topic, message, priority and look, so you can keep a row
 <details>
 <summary>Preview…</summary><br/>
 
-![preview](docs/res/ntfyDispatch.gif)
+![preview](res/ntfyDispatch.gif)
 
 </details><br/>
 
