@@ -1,3 +1,5 @@
+# <img src="docs/res/ntfydispatch_icon_1024.png" width=150>
+
 # ntfyDispatch
 
 Send a preset [ntfy](https://ntfy.sh)[^1] notification straight from your Android home screen with one tap on a customizable widget (or two or three quick taps if you want protection against accidental sends).
@@ -17,19 +19,17 @@ Each widget has its own topic, message, priority and look, so you can keep a row
 - Works over Wi-Fi, mobile data and VPN
 - No accounts, no analytics, no ads: the app only talks to the ntfy server you choose
 
-## Requirements
-
-- Android 12 (API 31) or later
-- The [ntfy app](https://docs.ntfy.sh/subscribe/phone/) on the device that should receive the notifications (or any other ntfy client)
-
-## Install
-
 <details>
 <summary>Preview…</summary><br/>
 
 ![preview](docs/res/ntfyDispatch.gif)
 
 </details><br/>
+
+## Requirements
+
+- Android 12 (API 31) or later
+- The [ntfy app](https://docs.ntfy.sh/subscribe/phone/) on the device that should receive the notifications (or any other ntfy client)
 
 **Latest release:** [ntfyDispatch_v1.0.1.apk](https://github.com/erykjj/ntfyDispatch/releases/download/v1.0.1/ntfyDispatch_v1.0.1.apk)
 
