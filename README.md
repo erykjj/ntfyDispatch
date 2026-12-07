@@ -29,7 +29,7 @@ Each widget has its own topic, message, priority and look, so you can keep a row
 - Android 12 (API 31) or later
 - The [ntfy app](https://docs.ntfy.sh/subscribe/phone/) on the device that should receive the notifications (or any other ntfy client)
 
-**Latest release:** [ntfyDispatch_v1.0.1.apk](https://github.com/erykjj/ntfyDispatch/releases/download/v1.0.1/ntfyDispatch_v1.0.1.apk)
+**Latest release:** [ntfyDispatch_v1.1.0.apk](https://github.com/erykjj/ntfyDispatch/releases/download/v1.1.0/ntfyDispatch_v1.1.0.apk)
 
 ## Set up
 
