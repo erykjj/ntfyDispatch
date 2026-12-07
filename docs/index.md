@@ -2,7 +2,7 @@
 
 # ntfyDispatch
 
-Send a preset [ntfy](https://ntfy.sh)[^1] notification straight from your Android home screen with one tap on a customizable widget (or two or three quick taps if you want protection against accidental sends).
+Send preset [ntfy](https://ntfy.sh)[^1] notifications straight from your Android home screen with one tap on customizable widgets (or two or three quick taps if you want protection against accidental sends).
 
 Each widget has its own topic, message, priority and look, so you can keep a row of dedicated buttons ("Home", "Need help", "Door open", ...) that notify another device in seconds.
 
