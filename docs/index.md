@@ -1,4 +1,4 @@
-# <img src="res/ntfydispatch_icon_1024.png" width=150>
+# <img src="res/ntfydispatch_icon.png" width=150>
 
 # ntfyDispatch
 
