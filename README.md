@@ -1,6 +1,4 @@
-# <img src="docs/res/ntfydispatch_icon.png" width=150>
-
-# ntfyDispatch
+# <img src="docs/res/ntfydispatch_icon.png" width=35> ntfyDispatch
 
 Send preset [ntfy](https://ntfy.sh)[^1] notifications straight from your Android home screen with one tap on customizable widgets (or two or three quick taps if you want protection against accidental sends).
 
