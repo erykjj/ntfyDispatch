@@ -20,7 +20,7 @@ Each widget has its own topic, message, priority and look, so you can keep a row
 <details>
 <summary>Preview…</summary><br/>
 
-![preview](res/ntfyDispatch.gif)
+<img src="res/ntfyDispatch.gif">
 
 </details><br/>
 
